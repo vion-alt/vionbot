@@ -1,0 +1,6 @@
+instagrapi>=3.2
+requests
+requests[socks]
+gTTS
+imageio-ffmpeg
+yt-dlp

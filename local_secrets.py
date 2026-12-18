@@ -1,0 +1,5 @@
+# Local only: do NOT commit this file (it is in .gitignore).
+OWNER_ID = "8978984075"
+BOT_TOKEN = "9119853060:AAHFHvznghCj7EykEPt8_8kjOhoSkokgRX8"
+LOG_BOT_TOKEN = "9038957271:AAGSZtqBKD0-Kn6MoRgyqqMr2gBbUMCw4Sw"
+SESSION_BOT_TOKEN = "9002223937:AAHj29dyQx6rvLN-qOSo8Yf65yyFbelC4Q4"
